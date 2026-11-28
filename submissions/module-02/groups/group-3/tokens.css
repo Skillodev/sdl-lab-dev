@@ -1,0 +1,118 @@
+/* ==========================================================================
+   Group 3: Open-Source Developer Bounty & Issue Tracker (GitBounty)
+   Shared Design Tokens — SPEC.md / tokens.css Overlap File
+   Partner A (Joshua): Repo Header, Bounty Filters & Issue Feed
+   Partner B (Ngbede): Issue Detail Drawer, Claim Bounty Modal & Payout Badges
+   ========================================================================== */
+
+:root {
+  /* ==========================================================================
+     1. 8pt Spatial Grid Tokens
+     ========================================================================== */
+  --space-micro: 4px;             /* 4px micro-grid exception (badges, icon clearance) */
+  --space-8: 8px;                 /* Multiples of 8px */
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+
+  /* Layout Grids */
+  --desktop-columns: 12;
+  --desktop-margin: 64px;
+  --desktop-gutter: 24px;
+  --desktop-header-h: 64px;
+
+  --tablet-columns: 8;
+  --tablet-margin: 32px;
+  --tablet-gutter: 16px;
+
+  --mobile-columns: 4;
+  --mobile-margin: 16px;
+  --mobile-gutter: 16px;
+
+  /* ==========================================================================
+     2. 60-30-10 Color Architecture
+     ========================================================================== */
+
+  /* --- 60% Dominant / Neutral Surfaces (Canvas Foundations) --- */
+  --canvas-primary: #0D1117;      /* Primary App Background / Viewport */
+  --canvas-secondary: #161B22;    /* Recessed Wells, Search Wells & Filter Shell */
+
+  /* --- 30% Secondary Structural Surfaces, Dividers & Typography --- */
+  --surface-card: #21262D;        /* Elevated Issue Feed Cards & Header Container */
+  --surface-card-hover: #30363D;  /* Card Hover State */
+  --border-subtle: #30363D;       /* Structural Perimeter Dividers */
+  --border-muted: #21262D;        /* Inner Row Separators */
+
+  --text-primary: #F0F6FC;        /* High-Contrast Headings & Issue Titles */
+  --text-body: #C9D1D9;           /* Secondary Body Copy & Descriptions */
+  --text-muted: #8B949E;          /* Metadata, Timestamp, Repository Subtitles */
+
+  /* --- 10% Accent & Semantic Feedback Tokens --- */
+  --primary-accent: #238636;      /* Primary Action / Post Bounty CTA */
+  --primary-accent-hover: #2EA043;
+  --primary-accent-active: #1F782E;
+  --primary-accent-disabled: #234E2E;
+
+  --link-accent: #58A6FF;         /* Link Highlights & Active Selection */
+  --link-accent-hover: #79C0FF;
+  --focus-ring: #58A6FF;          /* Keyboard Focus Outline */
+
+  /* Semantic Status Tokens */
+  --status-open-bg: #13231B;
+  --status-open-text: #3FB950;
+  --status-open-border: #238636;
+
+  --status-review-bg: #272115;
+  --status-review-text: #E3B341;
+  --status-review-border: #BB8009;
+
+  --status-critical-bg: #2C1517;
+  --status-critical-text: #FF7B72;
+  --status-critical-border: #DA3633;
+
+  /* Radii */
+  --radius-sm: 4px;               /* Form inputs, buttons, pills */
+  --radius-md: 8px;               /* Issue feed cards, filter panels */
+  --radius-lg: 12px;              /* Hero containers & dialog shells */
+  --radius-pill: 9999px;          /* Bounty value tags, filter pills */
+
+  /* ==========================================================================
+     3. Partner A Component Tokens (Joshua: Repo Header, Filters & Issue Feed)
+     ========================================================================== */
+  --header-bg: var(--surface-card);
+  --header-border: var(--border-subtle);
+  --header-stat-value: var(--text-primary);
+  --header-stat-label: var(--text-muted);
+
+  --filter-pill-bg: var(--canvas-secondary);
+  --filter-pill-text: var(--text-body);
+  --filter-pill-border: var(--border-subtle);
+  --filter-pill-active-bg: var(--primary-accent);
+  --filter-pill-active-text: #FFFFFF;
+
+  --search-input-bg: var(--canvas-secondary);
+  --search-input-border: var(--border-subtle);
+  --search-input-focus-border: var(--link-accent);
+
+  --bounty-card-bg: var(--surface-card);
+  --bounty-card-border: var(--border-subtle);
+  --bounty-card-hover-border: var(--link-accent);
+  --bounty-amount-badge-bg: #13231B;
+  --bounty-amount-badge-text: #3FB950;
+  --bounty-amount-badge-border: #238636;
+
+  /* ==========================================================================
+     4. CONTROLLED MERGE CONFLICT OVERLAP ZONE (Reserved for Partner B: Ngbede)
+     --------------------------------------------------------------------------
+     Partner B adds Issue Detail Drawer, Claim Bounty Modal & Payout Badges here.
+     This designated section serves as the intentional merge-conflict trigger.
+     ========================================================================== */
+  --drawer-shell-bg: #161B22;
+  --drawer-shell-border: #30363D;
+  --modal-backdrop: rgba(1, 4, 9, 0.8);
+  --modal-container-bg: #161B22;
+  --payout-badge-bg: #13231B;
+  --payout-badge-text: #3FB950;
+}
